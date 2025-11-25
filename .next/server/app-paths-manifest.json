@@ -1,0 +1,4 @@
+{
+  "/page": "app/page.js",
+  "/agent-list/page": "app/agent-list/page.js"
+}
